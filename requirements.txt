@@ -1,0 +1,19 @@
+# PyTorch ve torchvision: GPU (CUDA) desteği için sisteminize uygun sürümü https://pytorch.org üzerinden kurmanız önerilir.
+torch>=2.2.0
+torchvision>=0.17.0
+
+# Veri işleme ve bilimsel hesaplama
+numpy>=1.26.0
+pandas>=2.1.0
+h5py>=3.10.0
+Pillow>=10.0.0
+kagglehub>=0.3.0
+
+# Değerlendirme ve görselleştirme
+scikit-learn>=1.4.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Not defteri ortamı
+jupyter>=1.0.0
+ipykernel>=6.29.0
