@@ -4,7 +4,7 @@
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.x-ee4c2c.svg)](https://pytorch.org/)
 [![Dataset](https://img.shields.io/badge/Dataset-PatchCamelyon%20(CC0)-00877D.svg)](https://www.kaggle.com/datasets/andrewmvd/metastatic-tissue-classification-patchcamelyon)
 
-Bu depo, **96 × 96 RGB mikroskop doku görüntülerinde** kanserli (metastatik) doku tespiti için **sıfırdan tasarlanan özel evrişimli sinir ağları (CNN)** ile **ImageNet ön eğitimli ResNet-50 aktarım öğrenmesi** stratejilerini sızıntısız, tekrarlanabilir ve adil bir deney protokolü altında karşılaştıran bağımsız bir ampirik çalışmayı içerir.
+Bu depo, **96 × 96 RGB mikroskop doku görüntülerinde** kanserli (metastatik) doku tespiti için **sıfırdan tasarlanan özel evrişimli sinir ağları (CNN)** ile **ImageNet ön eğitimli ResNet-50 aktarım öğrenmesi** stratejilerini sızıntısız, tekrarlanabilir ve adil bir deney protokolü altında karşılaştıran bağımsız bir çalışmayı içerir.
 
 > **Temel Araştırma Sorusu:** 262.144 eğitim örneğine sahip PatchCamelyon veri setinde, ImageNet üzerinde önceden eğitilmiş ResNet-50 ile kademeli aktarım öğrenmesi uygulamak (öznitelik çıkarma, kısmi ince ayar, tam ince ayar), aynı eğitim bütçesi altında sıfırdan eğitilen hafif bir artık bağlantılı CNN mimarisine (`ResNETStyleCNN`) kıyasla daha yüksek genelleme başarımı ve hasta yakalama (Recall) oranı sağlar mı?
 
@@ -142,4 +142,4 @@ pip install -r requirements.txt
 ## Yazarlar
 
 * **Utku Kantar** — [@utkukntr](https://github.com/utkukntr)
-* **Tanay Altıkoğlu**
+* **Tanay Altıkoğlu** — [@Tanayy1](https://github.com/Tanayy1)
